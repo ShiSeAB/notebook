@@ -129,7 +129,10 @@ nav:
       - 循环神经网络: DeepLearning/Recurrent neural network.md
       - 现代循环神经网络: DeepLearning/Modern RNN.md
       - 注意力机制: DeepLearning/Attention Mechanisms
+      - Transformer 架构: DeepLearning/Transformer.md
   - CS课程:
+    - 计算机网络:
+      - Computer network/index.md
     - 编译原理:
       - Compiler/index.md
       - Introduction: Compiler/Introduction.md
