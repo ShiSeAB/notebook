@@ -125,7 +125,7 @@ Monte Carlo refers to algorithms that rely on repeated random sampling to obtain
 - t表示每条轨迹中的第t步
 - n表示第n次采样得到的轨迹
 
-给所有动作的 reward 都减去一个 baseline，以分辨在当前局势下，哪个动作相对较好：
+给所有动作的 reward 都减去一个 baseline（这也可以减小 rewards 之间的方差，GRPO 使用的是给每组 reward减去均值，再除以标准差；PPO则是使用 GAE ），以分辨在当前局势下，哪个动作相对较好：
 
 ![image-20250524104315430](./basic_1.assets/image-20250524104315430.png)
 

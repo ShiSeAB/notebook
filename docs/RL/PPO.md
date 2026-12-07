@@ -107,6 +107,8 @@ loss：可以看到当 chosen得分低于rejected，loss指数级上升，而高
 
 ### PPO
 
+![image-20260212212413732](./PPO.assets/image-20260212212413732.png)
+
 **Actor/Critic Model** 在RLHF阶段是 **需要训练** 的。
 
 流程：
